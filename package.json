@@ -9,7 +9,8 @@
     "@dnd-kit/utilities": "^3.2.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "shuutils": "^12.0.0"
+    "shuutils": "^12.0.0",
+    "workbox-window": "^7.4.1"
   },
   "description": "web app to visualize & reach goals",
   "devDependencies": {
@@ -33,6 +34,7 @@
     "turbo": "^2.11.10",
     "typescript": "~7.0.2",
     "vite": "^8.3.5",
+    "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.0.5"
   },
   "homepage": "https://github.com/Shuunen/goals",
