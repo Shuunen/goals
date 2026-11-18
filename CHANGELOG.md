@@ -20,7 +20,7 @@ All notable changes to this project are documented here.
 
 ## [0.2.1] - 2026-11-13
 
-### Changed
+### Changed in 0.2.1
 
 - Add a VS Code colour scheme to tell this project window apart
 - Drop the redundant `run_install` option from the CI
