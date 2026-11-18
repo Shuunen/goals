@@ -6,6 +6,7 @@ All notable changes to this project are documented here.
 
 ### Changed
 
+- Generate the app icons from a new logo with `build:assets`
 - Drop the redundant `onlyBuiltDependencies` from the pnpm workspace
 - Add the repo-check schema to its config
 - Align the web manifest colors and the VS Code window colors on the theme color
