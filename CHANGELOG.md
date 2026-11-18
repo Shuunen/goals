@@ -10,6 +10,7 @@ All notable changes to this project are documented here.
 - Drop the redundant `onlyBuiltDependencies` from the pnpm workspace
 - Add the repo-check schema to its config
 - Align the web manifest colors and the VS Code window colors on the theme color
+- Rename the web app manifest to `manifest.webmanifest`, the standard extension
 
 ### Added
 
