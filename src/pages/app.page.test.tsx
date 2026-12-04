@@ -1,7 +1,9 @@
 import { act, fireEvent, render, screen } from '@testing-library/react'
+import type { registerSW } from 'virtual:pwa-register'
 import { useServiceWorker } from '../hooks/use-service-worker'
 import { App } from './app.page'
 
+vi.mock(import('virtual:pwa-register'), () => ({ registerSW: vi.fn<typeof registerSW>() }))
 vi.mock(import('../hooks/use-service-worker'), async importOriginal => ({ ...(await importOriginal()), useServiceWorker: vi.fn<() => void>() }))
 
 function indexOf(element: HTMLElement) {
