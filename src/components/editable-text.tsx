@@ -20,8 +20,8 @@ const minPastedGoals = 2
 
 function shake(field: HTMLTextAreaElement) {
   field.classList.remove('shake')
-  // reading a layout value restarts the animation when it was already playing
-  void field.offsetWidth
+  // asking for the layout box forces a reflow, which restarts the animation when it was already playing
+  field.getBoundingClientRect()
   field.classList.add('shake')
 }
 

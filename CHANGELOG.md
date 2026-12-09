@@ -6,6 +6,9 @@ All notable changes to this project are documented here.
 
 ### Changed
 
+- Update the dependencies, pnpm to 12.28.0 and Node to 26.15.0
+- Turn off the oxlint `vitest/padding-around-all` and `vitest/padding-around-expect-groups` rules and restart the shake animation with `getBoundingClientRect`
+- Override `glob` and `minimatch` under vite-plugin-pwa to fix 4 moderate advisories
 - Generate the app icons from a new logo with `build:assets`
 - Drop the redundant `onlyBuiltDependencies` from the pnpm workspace
 - Add the repo-check schema to its config
